@@ -1,0 +1,18 @@
+# Xcode / Swift
+build/
+DerivedData/
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcscmblueprint
+Pods/
+Carthage/Build/
+.DS_Store
+/.build/
+Packages
+
